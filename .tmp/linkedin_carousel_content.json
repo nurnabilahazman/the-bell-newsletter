@@ -1,28 +1,28 @@
 {
-  "week": 5,
-  "post_type": "building_from_zero",
-  "cover_title": "Receipt OCR Got Me Stuck",
-  "cover_subtitle": "Fix lighting, get data, automate expenses",
+  "week": 6,
+  "post_type": "system_reveal",
+  "cover_title": "Clean Meeting Notes Instantly",
+  "cover_subtitle": "Turn messy transcripts into structured tasks",
   "slides": [
     {
-      "title": "The problem",
-      "body": "→ Photo taken under fluorescent light → glare obscured text → Claude returned empty result."
+      "title": "The Problem",
+      "body": "→ 12‑page PDF full of bullet points, timestamps, and typos. → No clear owners or due dates. → Manual sorting takes hours."
     },
     {
-      "title": "First attempt",
-      "body": "→ Prompted “extract table from image” → same empty output → assumed AI fault."
+      "title": "The Prompt",
+      "body": "→ Paste the raw text into Claude. → Ask: “List each action item with owner and deadline in a table.” → Claude returns a clean CSV format."
     },
     {
-      "title": "The simple fix",
-      "body": "→ Retake with phone flash → crop borders → run again → full line items appear."
+      "title": "The Output",
+      "body": "→ 7 rows, 3 columns. → Owner, Task, Deadline. → Ready to copy into Google Sheets or Notion."
     },
     {
-      "title": "Automate the flow",
-      "body": "→ CSV generated → import into Google Sheets → expense row created automatically."
+      "title": "Cost & Time",
+      "body": "→ API call: RM0.90. → Build time: 6 hours total. → Run time: 45 seconds per document."
     },
     {
-      "title": "Next steps",
-      "body": "→ Test crumpled receipts → add pre‑processing script → reduce crashes."
+      "title": "How to Use It",
+      "body": "→ Save the prompt in your Claude workspace. → Each week, paste new notes, hit run, export. → Add to your newsletter or project board."
     }
   ],
   "last_slide": "Follow for weekly posts on building with AI from scratch."

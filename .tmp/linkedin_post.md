@@ -1,31 +1,23 @@
-# LinkedIn Post — Week 5
-# Type: building_from_zero
-# Generated: 2026-11-08 20:56
+# LinkedIn Post — Week 6
+# Type: system_reveal
+# Generated: 2026-11-15 21:26
 
 ---
 
-My OCR script turned my receipt into a blank PDF – three minutes of work vanished.  
+I spent 3 hours cleaning a 12‑page meeting transcript… and still missed two action items.  
 
-I snapped a lunch receipt, fed the image to Claude, expected line items.  
+Claude turned that mess into a tidy table: Owner | Task | Deadline.  
 
-Claude read the text, but the layout confused it and returned “no data”.  
+I fed the raw notes, added a prompt, and got back 7 rows in 45 seconds.  
 
-I tried a different prompt: “extract table from image”. Same result.  
+Cost? RM0.90 for the API call plus my laptop’s electricity.  
 
-Then I realized the photo was taken under fluorescent light, causing glare.  
+Total build time: 6 hours spread over three evenings.  
 
-I retook the photo with my phone’s flash, trimmed the edges, and ran it again.  
+Steps: copy‑paste, run Claude, export CSV.  
 
-Now the script pulled every line, total, and tax amount into a CSV file.  
+The result lives in my weekly newsletter draft, so I never lose a task again.  
 
-I piped that CSV straight into my expense spreadsheet – no manual entry.  
+If you’re stuck juggling notes and deadlines, this tiny automation saves you hours every week.  
 
-It’s only the first week of this receipt‑to‑expense pipeline, so I’ve logged 0 paid users and 3 free testers.  
-
-Their feedback? “Nice, but it crashes when the receipt is crumpled.”  
-
-I’m debugging the edge cases now, and the SaaS dashboard shows the crash logs.  
-
-If you’re stuck at “my AI reads nothing”, check lighting, angle, and clean the image first.  
-
-♻️ Repost if this would have saved you an hour of trial‑and‑error.
+♻️ Repost if this would have saved you time.

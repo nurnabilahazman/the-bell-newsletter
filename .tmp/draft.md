@@ -1,4 +1,4 @@
-# The Bell — Week 8 · November 08, 2026
+# The Bell — Week 9 · November 15, 2026
 
 >>>TAGLINE
 Build. Ship. Earn.
@@ -6,30 +6,29 @@ Build. Ship. Earn.
 
 ## 🛠️ SECTION 1 — Project of the Week
 
-**Week 8 of 12: Document Q&A Bot**
+**Week 9 of 12: Receipt → Expense Spreadsheet**
 
-*AI + file handling*
+*Image + data processing*
 
 Paste the prompt below into Claude. Follow each step. You'll have a working tool by the end of the session.
 
 >>>PROMPT
-You are helping me build a Python document Q&A tool. Here is exactly what I need:
+You are helping me build a Python tool that reads receipts from photos and saves the data to Google Sheets. Here is exactly what I need:
 
-1. Accept a PDF file as input
-2. Extract all text from the PDF, split into chunks of 500 words with 50-word overlap
-3. For each question the user asks, find the 3 most relevant chunks using simple keyword matching + sentence similarity
-4. Send those chunks + the question to Groq AI and get a precise answer with page number references
-5. Keep a conversation history so follow-up questions work correctly
-6. Save the full Q&A session to a .txt log file
-7. Build a simple command-line interface: user types question, gets answer, types next question, types 'quit' to exit
-8. Use: PyPDF2, groq, python-dotenv
+1. Accept an image file (JPG or PNG) of a receipt as input
+2. Use a free OCR service (Tesseract) to extract the text from the image
+3. Send the extracted text to Groq AI to parse: merchant_name, date, total_amount, currency, item_list (name + price for each item), payment_method
+4. Save the structured data to a Google Sheet (one row per receipt, one tab for summary, one tab for itemised)
+5. Also auto-categorise the expense (Food, Transport, Shopping, Bills, Entertainment, Other) based on merchant name
+6. If a field can't be read clearly, mark it as 'CHECK' so I know to verify it manually
+7. Use: pytesseract, Pillow, groq, gspread, python-dotenv
 
 Please:
 a) Write the complete script
-b) List every pip install
-c) Handle PDFs that are scanned images (no selectable text) — what library handles that?
-d) Show me an example session with a real question and answer
-e) What would I need to add to make this work as a simple web page?
+b) How do I install Tesseract on a Mac (it is not a pip package)?
+c) How do I improve OCR accuracy for blurry or crumpled receipts?
+d) Show me how to test it with a sample receipt image
+e) What are the limitations of free OCR vs paid services like Google Vision?
 >>>END
 
 >>>DOC
@@ -45,30 +44,30 @@ One product per theme. Research done. Prompt ready. Just paste and create.
 
 ### 🗂️ Productivity & Trackers
 
-**This week's product:** Paycheck‑to‑Paycheck Budget Tracker
+**This week's product:** Paycheck-to-Paycheck Budget Tracker
 
-**Store inspiration:** [“2024 2025 Budget Spreadsheet” on Etsy Indonesia — Simple, all‑in‑one layout with clear monthly, annual, and debt sections that lets users see the whole picture at a glance](https://www.etsy.com/market/2024_2025_budget_spreadsheet)
+**Store inspiration:** [“2024 2025 Budget Spreadsheet” — simple dark‑mode Google Sheet with clear monthly, annual, and paycheck tabs that reads like a dashboard](https://www.etsy.com/market/2024_2025_budget_spreadsheet)
 
 **What buyers love:**
-- Instant visual cash‑flow overview
-- Editable formulas that auto‑update
-- Printable summary sheet
+- Instant‑readable charts
+- One‑click expense categories
+- Mobile‑friendly layout
 
 **Your edge — make it better:**
-- Add a “Year‑End Savings Goal” dashboard with progress bar
-- Include a “Bill Due Calendar” tab with conditional‑format reminders
-- Offer a ready‑to‑print “Financial Freedom Checklist” PDF
+- Add a “Year‑End Review” tab with auto‑calculated savings targets
+- Include conditional‑formatting for overspending alerts (red/green)
+- Provide a printable PDF summary page in navy & gold for offline review
 
 **How to build it in Canva:**
-1. Open Canva → search "debt tracker" and choose a modern grid design
-2. Add a master debt list table with columns for creditor, balance, rate, and minimum payment
-3. Create separate snowball and avalanche schedule pages for monthly payment allocation
-4. Include progress bar charts for each debt and an overall payoff timeline
+1. Open Canva → search "savings tracker" and pick a pastel‑colored template with progress bars
+2. Add individual goal pages for up to 5 targets, each with target amount, deadline, and monthly contribution table
+3. Insert a yearly overview sheet that aggregates all goals and total saved amount
+4. Design a habit‑tracker style checklist for weekly saving actions
 5. Export as PDF Print → upload to Etsy as a digital download
 
-**Launch price:** $4.49
-**Etsy title:** Debt Payoff Tracker PDF Printable – Fast‑Track Debt Snowball & Avalanche Planner
-**Tags:** debt tracker, payoff planner, budget printable, debt snowball, finance tool, debt avalanche, money saver
+**Launch price:** $4.99
+**Etsy title:** Savings Goal Tracker PDF Printable – Visual Planner for Holiday, Vacation & Emergency Savings
+**Tags:** savings tracker, goal planner, budget printable, savings chart, money goals, financial planner, save money
 
 [📋 View this week's full brief →](https://htmlpreview.github.io/?https://github.com/nurnabilahazman/the-bell-newsletter/blob/main/docs/current_productivity_brief.html)
 
@@ -76,57 +75,57 @@ One product per theme. Research done. Prompt ready. Just paste and create.
 
 **This week's product:** Beginner Japanese Hiragana Workbook
 
-**Store inspiration:** [“Korean Workbook” on Etsy Türkiye — Offers a complete set of practice pages, clear stroke order graphics, and printable answer key that learners love for self‑study](https://www.etsy.com/market/korean_workbook)
+**Store inspiration:** [“Complete Hiragana Bundle – Kira Pals” — bright, kid‑friendly PDF with traceable strokes and built‑in games that makes practice feel like play](https://www.etsy.com/market/hiragana_practice)
 
 **What buyers love:**
-- Large printable practice grids
-- Step‑by‑step stroke order diagrams
-- Answer key for self‑check
+- Trace‑over strokes
+- Fun characters with cute mascots
+- Printable on any printer
 
 **Your edge — make it better:**
-- Include QR codes linking to short pronunciation audio clips
-- Add a “Daily 5‑Minute Review” checklist page
-- Provide a printable “Kana Flashcard” sheet with cut‑out squares
+- Add a QR code linking to a 30‑second pronunciation audio clip for each character
+- Include a “Mix‑Match” word‑building activity on the back of every page
+- Provide a “Parent Guide” with progress tracking charts in navy/gold.
 
 **How to build it in Canva:**
-1. Open Canva → search "flashcard" template → choose minimalist pastel style
-2. Create 200 cards, front side with the Spanish word in Noto Serif, back side with English translation and example sentence
-3. Group words by theme (travel, emotions, daily routine) and add small icon for each category
-4. Apply a consistent color border, verify accent marks display correctly in Noto Serif
-5. Export as PDF Print (double‑sided) → list on Etsy as a digital download
+1. Open Canva → search "educational flashcard" template → select bright, child‑friendly layout
+2. Add 30 cards, front side with an illustrated body part label in Noto Sans, back side with pronunciation guide and English equivalent
+3. Use simple icons and pastel colors, ensuring diacritics show correctly in Noto Sans
+4. Include a QR code linking to audio pronunciation for each term
+5. Export as PDF Print → upload to Etsy as a digital download
 
-**Launch price:** $5.99
-**Etsy title:** Spanish 200-Word Intermediate Vocabulary Flashcards – Printable PDF Study Set
-**Tags:** spanish vocab, intermediate flashcards, pdf vocab pack, language study, spanish words, learn spanish, digital download
+**Launch price:** $3.99
+**Etsy title:** Spanish Body Parts Flashcards – Printable PDF for Kids & Adults
+**Tags:** spanish body parts, flashcards pdf, language teaching, spanish kids, vocab cards, learn spanish, digital printable
 
 [📋 View this week's full brief →](https://htmlpreview.github.io/?https://github.com/nurnabilahazman/the-bell-newsletter/blob/main/docs/current_language_brief.html)
 
 ### 👶 Children's Activities
 
-**This week's product:** Color and Shape Flashcards Pack
+**This week's product:** Scissor Skills Practice Sheets
 
-**Store inspiration:** [“Busy Book Best Seller” on Etsy Brazil — Highly visual, simple cut‑out pages that parents can print and assemble quickly, with bright colours and clear icons that kids instantly recognize](https://www.etsy.com/market/busy_book_best_seller)
+**Store inspiration:** [“My First Busy Book” — a colorful, 33‑page printable busy book that mixes cutting tasks with simple puzzles, driving high engagement for toddlers](https://www.etsy.com/market/busy_book_best_seller)
 
 **What buyers love:**
-- Vibrant colour palette
-- Easy‑to‑cut die‑cut outlines
-- Immediate play value out of the box
+- Large bold lines for easy cutting
+- Simple shapes that build confidence
+- Ready‑to‑print PDF that fits on Letter paper
 
 **Your edge — make it better:**
-- Add a “Matching Game” sheet with QR‑code‑linked audio prompts
-- Include a laminated version suggestion with printable “Protective Sleeve” page
-- Provide a printable “Progress Tracker” where kids can stamp completed sets
+- Add a “Progress Sticker” printable page for kids to affix after each completed sheet
+- Include a QR code linking to a 15‑second safety video on proper scissor handling
+- Offer a 3‑size set (small, medium, large) in one bundle for $12.99, catering to different motor‑skill levels.
 
 **How to build it in Canva:**
-1. Open Canva → search "flashcard template" → select a 3×5 inch vertical design
-2. Create 24 cards: 12 solid color cards and 12 basic shape cards with bold labels
-3. Add a simple border and a cute animal illustration on each card for visual interest
-4. Duplicate the layout, replace colors and shapes, then arrange two‑sided pages for easy printing
+1. Open Canva → search "cutting worksheet template" → choose a landscape 8.5×11 layout
+2. Design 10 progressive sheets: straight lines, curves, zig‑zags, simple shapes, and themed pictures (e.g., boats, stars)
+3. Add bold, dotted cut lines and a small illustration showing the direction of the cut
+4. Place a header with age suggestion and a space for the child's name on each sheet
 5. Export as PDF Print → upload to Etsy as a digital download
 
-**Launch price:** $4.49
-**Etsy title:** Color & Shape Flashcards PDF for Ages 2-4 – Printable Early Learning Cards
-**Tags:** flashcards, colorlearning, shapecards, toddler, preschool, printable, earlylearning
+**Launch price:** $4.99
+**Etsy title:** Scissor Skills Practice Sheets PDF for Ages 3-5 – Printable Cutting Worksheets
+**Tags:** scissors, cuttingsheets, preschool, fine motor, printable, kidsactivity, handwriting
 
 [📋 View this week's full brief →](https://htmlpreview.github.io/?https://github.com/nurnabilahazman/the-bell-newsletter/blob/main/docs/current_brief.html)
 
@@ -150,11 +149,11 @@ Full Bell Transcript roadmap, tech stack, competitor analysis, and how to get fi
 
 ## ⚡ SECTION 4 — Quick Wins This Week
 
-**1. Polish the Visuals** — Add a preview image that shows one fully‑filled flashcard set and the matching game board; use the gold accent to highlight the completed cards so shoppers can picture the finished product.
+**1. Polish the Visuals** — Add a preview image that shows each sheet filled in with sample cuts and a gold‑bordered tracker – buyers can instantly see the finished look.
 
-**2. Price for Value** — List the pack at $9.99 and include a “Bonus 12 extra cards” note; bundle a printable “Progress Tracker” as a free add‑on to justify the price and improve perceived value.
+**2. Price for Value** — List the Scissor Skills Pack at $12.99 and create a “Buy 2, Get 10% Off” bundle with a matching “Coloring Practice Sheets” product to boost average order value.
 
-**3. Get the First Sale Fast** — Run a 24‑hour launch on TikTok with a quick cut‑out demo video, add the #EtsyFinds and #KidsLearning hashtags, and link directly to the Etsy listing in the video description to drive immediate traffic.
+**3. Launch with a Hook** — Post a short TikTok demo of a child cutting the shapes while you narrate the safety tips; pin the video to your Etsy shop’s banner to drive traffic and first‑sale conversions.
 
 ---
 
