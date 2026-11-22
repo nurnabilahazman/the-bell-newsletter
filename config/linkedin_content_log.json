@@ -1,6 +1,6 @@
 {
-  "current_week": 7,
-  "post_type_index": 2,
+  "current_week": 8,
+  "post_type_index": 3,
   "history": [
     {
       "week": 1,
@@ -31,6 +31,11 @@
       "week": 6,
       "post_type": "system_reveal",
       "date": "2026-11-15"
+    },
+    {
+      "week": 7,
+      "post_type": "lesson_learned",
+      "date": "2026-11-22"
     }
   ]
 }

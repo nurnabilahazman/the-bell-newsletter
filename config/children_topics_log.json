@@ -6,7 +6,7 @@
     "Farm Animals Coloring Pages",
     "Safari Animals Coloring Pages"
   ],
-  "current_week": 8,
+  "current_week": 9,
   "history": [
     {
       "week": 1,
@@ -55,7 +55,13 @@
       "topic": "Scissor Skills Practice Sheets",
       "date": "2026-11-15",
       "block": 2
+    },
+    {
+      "week": 9,
+      "topic": "Farm Animals Coloring Pages",
+      "date": "2026-11-22",
+      "block": 2
     }
   ],
-  "last_run": "2026-11-15T21:25:53.993733"
+  "last_run": "2026-11-22T22:15:52.394614"
 }

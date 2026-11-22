@@ -1,23 +1,25 @@
-# LinkedIn Post — Week 6
-# Type: system_reveal
-# Generated: 2026-11-15 21:26
+# LinkedIn Post — Week 7
+# Type: lesson_learned
+# Generated: 2026-11-22 22:16
 
 ---
 
-I spent 3 hours cleaning a 12‑page meeting transcript… and still missed two action items.  
+“Forgot to add the header row in my CSV and the whole PDF report exploded.”  
 
-Claude turned that mess into a tidy table: Owner | Task | Deadline.  
+I assumed the Claude prompt would just read the file and spit out a neat PDF.  
 
-I fed the raw notes, added a prompt, and got back 7 rows in 45 seconds.  
+The script crashed on the first row, treated data as headers, and every chart was blank.  
 
-Cost? RM0.90 for the API call plus my laptop’s electricity.  
+I spent two hours hunting the error, then realized I needed to validate the sheet before processing.  
 
-Total build time: 6 hours spread over three evenings.  
+Now I always add a quick → `if not sheet.has_header(): raise "Add header"` step.  
 
-Steps: copy‑paste, run Claude, export CSV.  
+It catches the mistake instantly and saves me from broken reports.  
 
-The result lives in my weekly newsletter draft, so I never lose a task again.  
+Also, I set Claude to generate a one‑sentence summary only after the PDF is created, not before.  
 
-If you’re stuck juggling notes and deadlines, this tiny automation saves you hours every week.  
+That way I never waste tokens on a report that never renders.  
 
-♻️ Repost if this would have saved you time.
+If you’re turning spreadsheets into PDFs, add a header check and a “report‑ready?” flag first.  
+
+♻️ Repost if this would have saved you an afternoon.

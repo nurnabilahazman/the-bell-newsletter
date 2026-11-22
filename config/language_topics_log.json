@@ -6,7 +6,7 @@
     "Spanish Food and Drink Vocabulary Cards",
     "DELE A1/A2 Vocabulary Study Pack"
   ],
-  "current_week": 8,
+  "current_week": 9,
   "history": [
     {
       "week": 1,
@@ -55,7 +55,13 @@
       "topic": "Spanish Body Parts Flashcards",
       "date": "2026-11-15",
       "block": 2
+    },
+    {
+      "week": 9,
+      "topic": "Spanish Food and Drink Vocabulary Cards",
+      "date": "2026-11-22",
+      "block": 2
     }
   ],
-  "last_run": "2026-11-15T21:25:54.444698"
+  "last_run": "2026-11-22T22:15:52.851237"
 }

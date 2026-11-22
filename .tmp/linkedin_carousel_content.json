@@ -1,28 +1,28 @@
 {
-  "week": 6,
-  "post_type": "system_reveal",
-  "cover_title": "Clean Meeting Notes Instantly",
-  "cover_subtitle": "Turn messy transcripts into structured tasks",
+  "week": 7,
+  "post_type": "lesson_learned",
+  "cover_title": "Stop Broken CSV Reports",
+  "cover_subtitle": "Quick fixes to get reliable PDFs from spreadsheets",
   "slides": [
     {
-      "title": "The Problem",
-      "body": "→ 12‑page PDF full of bullet points, timestamps, and typos. → No clear owners or due dates. → Manual sorting takes hours."
+      "title": "The hidden assumption",
+      "body": "→ I thought Claude could handle any CSV. → I didn’t verify the file structure first. → Result: empty charts and failed PDFs."
     },
     {
-      "title": "The Prompt",
-      "body": "→ Paste the raw text into Claude. → Ask: “List each action item with owner and deadline in a table.” → Claude returns a clean CSV format."
+      "title": "Validate the header",
+      "body": "→ Add a tiny script step: `if not sheet.has_header(): raise \"Add header\"` → Stops the pipeline before Claude runs."
     },
     {
-      "title": "The Output",
-      "body": "→ 7 rows, 3 columns. → Owner, Task, Deadline. → Ready to copy into Google Sheets or Notion."
+      "title": "Use a “ready” flag",
+      "body": "→ After validation, set `report_ready = True`. → Only then call Claude to generate the PDF and commentary."
     },
     {
-      "title": "Cost & Time",
-      "body": "→ API call: RM0.90. → Build time: 6 hours total. → Run time: 45 seconds per document."
+      "title": "Save tokens, save time",
+      "body": "→ Claude only runs when `report_ready` is true. → No wasted AI calls on broken data, lower cost, faster feedback."
     },
     {
-      "title": "How to Use It",
-      "body": "→ Save the prompt in your Claude workspace. → Each week, paste new notes, hit run, export. → Add to your newsletter or project board."
+      "title": "Test with a tiny sample",
+      "body": "→ Run the pipeline on 5 rows first. → Spot errors early. → Scale up once the sample succeeds."
     }
   ],
   "last_slide": "Follow for weekly posts on building with AI from scratch."
