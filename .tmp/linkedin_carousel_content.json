@@ -1,29 +1,29 @@
 {
-  "week": 7,
-  "post_type": "lesson_learned",
-  "cover_title": "Stop Broken CSV Reports",
-  "cover_subtitle": "Quick fixes to get reliable PDFs from spreadsheets",
+  "week": 8,
+  "post_type": "tool_tip",
+  "cover_title": "Stop Duplicate API Keys",
+  "cover_subtitle": "Clean your credentials in minutes with Claude",
   "slides": [
     {
-      "title": "The hidden assumption",
-      "body": "→ I thought Claude could handle any CSV. → I didn’t verify the file structure first. → Result: empty charts and failed PDFs."
+      "title": "Why it matters",
+      "body": "→ Duplicate or expired keys cause silent failures. → One bad key can break an entire workflow. → Auditing manually is error‑prone."
     },
     {
-      "title": "Validate the header",
-      "body": "→ Add a tiny script step: `if not sheet.has_header(): raise \"Add header\"` → Stops the pipeline before Claude runs."
+      "title": "Prepare a CSV",
+      "body": "Create /home/nabilah/keys.csv. Columns: name,service,api_key,expires (YYYY‑MM‑DD). List every credential you use."
     },
     {
-      "title": "Use a “ready” flag",
-      "body": "→ After validation, set `report_ready = True`. → Only then call Claude to generate the PDF and commentary."
+      "title": "The prompt",
+      "body": "Paste this into Claude:"
     },
     {
-      "title": "Save tokens, save time",
-      "body": "→ Claude only runs when `report_ready` is true. → No wasted AI calls on broken data, lower cost, faster feedback."
+      "title": "What Claude returns",
+      "body": "A markdown table showing each key, duplicates highlighted, expired keys flagged **EXPIRED**, and a suggested secret‑manager name per service."
     },
     {
-      "title": "Test with a tiny sample",
-      "body": "→ Run the pipeline on 5 rows first. → Spot errors early. → Scale up once the sample succeeds."
+      "title": "Next steps",
+      "body": "Replace duplicates in your tools, store fresh keys in a secret manager, and re‑run the prompt to verify no conflicts remain."
     }
   ],
-  "last_slide": "Follow for weekly posts on building with AI from scratch."
+  "last_slide": "Follow for weekly AI‑automation tips from Malaysia."
 }

@@ -6,7 +6,7 @@
     "Emergency Fund Tracker",
     "Sinking Funds Planner"
   ],
-  "current_week": 9,
+  "current_week": 10,
   "history": [
     {
       "week": 1,
@@ -61,7 +61,13 @@
       "topic": "Emergency Fund Tracker",
       "date": "2026-11-22",
       "block": 2
+    },
+    {
+      "week": 10,
+      "topic": "Sinking Funds Planner",
+      "date": "2026-11-29",
+      "block": 2
     }
   ],
-  "last_run": "2026-11-22T22:15:52.624299"
+  "last_run": "2026-11-29T22:57:52.756714"
 }
