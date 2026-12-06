@@ -1,29 +1,29 @@
 {
-  "week": 8,
-  "post_type": "tool_tip",
-  "cover_title": "Stop Duplicate API Keys",
-  "cover_subtitle": "Clean your credentials in minutes with Claude",
+  "week": 9,
+  "post_type": "building_from_zero",
+  "cover_title": "Dashboard Crash at 3 am",
+  "cover_subtitle": "How I rebuilt a 11‑tool integration in a day",
   "slides": [
     {
-      "title": "Why it matters",
-      "body": "→ Duplicate or expired keys cause silent failures. → One bad key can break an entire workflow. → Auditing manually is error‑prone."
+      "title": "1️⃣ Identify the failure point",
+      "body": "→ Check error logs → Spot the Google Sheets OAuth quota error → Generate a new token with Claude’s prompt."
     },
     {
-      "title": "Prepare a CSV",
-      "body": "Create /home/nabilah/keys.csv. Columns: name,service,api_key,expires (YYYY‑MM‑DD). List every credential you use."
+      "title": "2️⃣ Fix the Notion API call",
+      "body": "→ Review Notion’s API docs → Add the missing “title” field → Test the call, record appears."
     },
     {
-      "title": "The prompt",
-      "body": "Paste this into Claude:"
+      "title": "3️⃣ Validate all 11 connections",
+      "body": "→ Run a simple “ping” script for each service → Log success/failure → Fix any remaining auth issues."
     },
     {
-      "title": "What Claude returns",
-      "body": "A markdown table showing each key, duplicates highlighted, expired keys flagged **EXPIRED**, and a suggested secret‑manager name per service."
+      "title": "4️⃣ Measure performance",
+      "body": "→ Load the HTML page on a laptop → Time the full refresh → 7 seconds total, acceptable for MVP."
     },
     {
-      "title": "Next steps",
-      "body": "Replace duplicates in your tools, store fresh keys in a secret manager, and re‑run the prompt to verify no conflicts remain."
+      "title": "5️⃣ Capture user feedback",
+      "body": "→ Add a short form to the dashboard → Ask for widget wishes → Use responses to prioritize next build."
     }
   ],
-  "last_slide": "Follow for weekly AI‑automation tips from Malaysia."
+  "last_slide": "Follow for weekly raw updates on building with Claude from Malaysia."
 }

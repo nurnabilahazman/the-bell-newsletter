@@ -1,4 +1,4 @@
-# The Bell — Week 11 · November 29, 2026
+# The Bell — Week 12 · December 06, 2026
 
 >>>TAGLINE
 Build. Ship. Earn.
@@ -6,29 +6,27 @@ Build. Ship. Earn.
 
 ## 🛠️ SECTION 1 — Project of the Week
 
-**Week 11 of 12: Auto-Report Generator from CSV/Sheets**
+**Week 12 of 12: Personal Automation Dashboard**
 
-*Data reporting*
+*Integration*
 
 Paste the prompt below into Claude. Follow each step. You'll have a working tool by the end of the session.
 
 >>>PROMPT
-You are helping me build a Python auto-report generator. Here is exactly what I need:
+You are helping me build a simple personal automation dashboard that connects all the tools I have built over the past 11 weeks. Here is exactly what I need:
 
-1. Read data from a Google Sheet or local CSV file
-2. Automatically detect numeric columns and generate appropriate charts (bar chart for categories, line chart for time series, pie chart for percentages) using Matplotlib
-3. Use Groq AI to write a 3-paragraph executive summary of the data: what's trending, what's surprising, what action to take
-4. Combine everything into a professional PDF report: cover page with title + date, AI executive summary, all charts with captions, raw data table
-5. Brand the report with Bell colours (navy #1A1A2E, gold #C9A84C)
-6. Save as report_[date].pdf
-7. Use: pandas, matplotlib, reportlab, gspread, groq, python-dotenv
+1. A simple command-line menu that lists all my tools: Newsletter Pipeline, Web Scraper, PDF Invoice Generator, YouTube Transcript Tool, Email Auto-Responder, Price Monitor, Social Media Generator, Document Q&A, Receipt Scanner, Meeting Notes Processor, Report Generator
+2. User picks a number, tool runs, output is shown
+3. A simple log that records every time I run a tool: tool_name, date, run_time_seconds, success/fail, output_file
+4. A weekly summary email (sent every Sunday) showing: which tools I ran, how many times, any errors
+5. A settings file (settings.json) where I can toggle each tool on/off
 
 Please:
-a) Write the complete script
-b) List every pip install
-c) How do I make charts look professional and not default-ugly matplotlib style?
-d) Show me how to test it with a sample 3-column CSV
-e) How would I automate this to run every Monday and email me the report?
+a) Write the complete dashboard script
+b) How do I make this open automatically when I start my Mac?
+c) How would I turn this into a simple web interface I can open in a browser?
+d) What would be the next step to package this as a product I could sell?
+e) Reflect on the 12 projects we built — what skills do I now have that I did not have before?
 >>>END
 
 >>>DOC
@@ -44,88 +42,88 @@ One product per theme. Research done. Prompt ready. Just paste and create.
 
 ### 🗂️ Productivity & Trackers
 
-**This week's product:** Paycheck‑to‑Paycheck Budget Tracker
+**This week's product:** Simple Monthly Budget Tracker for Google Sheets
 
-**Store inspiration:** [“The Ultimate Budget 3.0” — a sleek, all‑in‑one spreadsheet with annual, monthly, and paycheck tabs plus visual charts that let buyers see every dollar at a glance](https://www.etsy.com/market/budget_planner_2024)
+**Store inspiration:** [“PLR / RESELL SIMPLE MONTHLY BUDGET” — sells because it’s a ready‑to‑resell PLR file with 15 pre‑filled tabs, making it instant cash for beginners](https://www.etsy.com/au/market/best_selling_digital_products_2025)
 
 **What buyers love:**
-- Visual charts that turn numbers into easy‑to‑read graphs
-- Built‑in bill calendar that auto‑highlights due dates
-- Sinking‑fund sections for saving goals
+- Instantly editable formulas
+- Clean visual hierarchy
+- Mobile‑friendly layout
 
 **Your edge — make it better:**
-- Add a “Quarterly Review” dashboard with auto‑calculated variance bars
-- Include pre‑filled example data for a single‑person household
-- Use Bell colour palette (navy headers, gold accent cells) for a premium look
+- Add a built‑in debt‑snowball calculator
+- Include a “Year‑End Review” dashboard with charts in navy & gold
+- Provide a one‑page cheat sheet that explains each tab in plain language
 
 **How to build it in Canva:**
-1. Open Canva → search "sinking fund" and choose a grid‑based design with pastel accents
-2. Add a master table listing common sinking fund categories with target amounts and due dates
-3. Create monthly contribution sheets for each category with space for amount saved and balance
-4. Include a visual funnel chart that shows overall fund health across all categories
+1. Open Canva → search "minimal budget planner" template
+2. Duplicate the layout and add paycheck-specific sections (gross, tax, net, allocations)
+3. Insert editable dollar fields and color‑code categories
+4. Add a simple instruction box and page numbers
 5. Export as PDF Print → upload to Etsy as a digital download
 
-**Launch price:** $5.49
-**Etsy title:** Sinking Funds Planner PDF Printable – Organized Savings for Bills, Gifts & Big Purchases
-**Tags:** sinking funds, savings planner, budget printable, bill tracker, gift fund, money organizer, financial planner
+**Launch price:** $5.99
+**Etsy title:** Paycheck Budget Template Printable – Instant PDF for Accurate Salary Planning & Expense Tracking
+**Tags:** budget template, paycheck planner, salary tracker, printable finance, monthly budget, budget worksheet, instant download
 
 [📋 View this week's full brief →](https://htmlpreview.github.io/?https://github.com/nurnabilahazman/the-bell-newsletter/blob/main/docs/current_productivity_brief.html)
 
 ### 📚 Language Learning
 
-**This week's product:** Japanese Hiragana Mastery Workbook
+**This week's product:** Beginner Japanese Hiragana Practice Workbook
 
-**Store inspiration:** [“Japanese Hiragana Alphabet Practice Sheets” — a comprehensive 105‑page bundle that mixes trace‑and‑write practice with free‑form sheets, making learners feel progress fast](https://www.etsy.com/listing/1868149391/japanese-hiragana-alphabet-practice)
+**Store inspiration:** [“Japanese Hiragana Alphabet Practice Writing Sheets” — high ratings because each sheet pairs a large character guide with traceable lines and a blank practice area, making self‑study easy](https://www.etsy.com/listing/1868149391/japanese-hiragana-alphabet-practice)
 
 **What buyers love:**
-- 105 pages of repeatable practice
-- Clear stroke‑order diagrams above each character
-- Blank “free writing” pages for creativity
+- Large, clear character models
+- Trace‑friendly dotted lines
+- Printable on A4 without scaling issues
 
 **Your edge — make it better:**
-- Add a “Katakana Intro” mini‑section (10 pages)
-- Include a QR code linking to a short pronunciation audio file
-- Use Bell colours (navy headings, gold accent boxes) for a cohesive brand look
+- Include a QR code linking to a short pronunciation video for each row
+- Add a “Progress Tracker” page with checkboxes for each character
+- Use Bell navy for headings and gold for accent marks to stand out on print
 
 **How to build it in Canva:**
-1. Open Canva → search "study guide" template → pick professional layout with sections
-2. Create sections for A1 and A2 vocab, each page listing words in Noto Serif with accent marks, definition, and example sentence
-3. Add a QR‑code column linking to audio pronunciation, and color‑code difficulty levels
-4. Insert a mini‑quiz at the end of each level, testing recall with fill‑in‑the‑blank format
+1. Open Canva → search "language worksheet" template → choose a clean grid layout with pastel accents
+2. Add 30 Katakana characters in Noto Sans JP, set line spacing for traceable strokes
+3. Insert instructional captions in English using Noto Serif, test character rendering on both Mac and Windows
+4. Create a header with product title and a footer with page numbers and copyright notice
 5. Export as PDF Print → upload to Etsy as a digital download
 
-**Launch price:** $6.99
-**Etsy title:** DELE A1/A2 Vocabulary Study Pack – Printable PDF for Exam Prep
-**Tags:** dele a1, dele a2 vocab, spanish exam, study pack pdf, language test, spanish prep, digital study
+**Launch price:** $4.99
+**Etsy title:** Japanese Katakana Practice Sheets Printable PDF for Beginners – 30 Traceable Charts
+**Tags:** katakana, japanese print, language worksheet, study printable, japan study, trace letters, learn katakana
 
 [📋 View this week's full brief →](https://htmlpreview.github.io/?https://github.com/nurnabilahazman/the-bell-newsletter/blob/main/docs/current_language_brief.html)
 
 ### 👶 Children's Activities
 
-**This week's product:** Safari Animals Coloring Pages
+**This week's product:** Morning Routine Chart Printable
 
-**Store inspiration:** [“Busy Book Best Seller” — a high‑reviewed printable busy‑book pack that offers bright, cut‑and‑glue activities, proving parents love ready‑to‑print, laminatable pages](https://www.etsy.com/market/busy_book_best_seller)
+**Store inspiration:** [“Preschool Learning Binder: Toddler Busy Book, Kids Activities” — sells because parents love a ready‑to‑print, color‑coded routine sheet that kids can stick stickers on, turning mornings into a game](https://www.etsy.com/market/top_selling_printable_kids_book)
 
 **What buyers love:**
-- Bold, recognizable animal illustrations
-- Large, simple outlines for easy coloring
-- One‑page per animal for quick print‑and‑play
+- Simple visual steps
+- Sticker‑ready boxes
+- Bright, friendly colors
 
 **Your edge — make it better:**
-- Add a “Color‑by‑Number” version for each animal
-- Include a matching “Animal Fact” sheet (educational bonus)
-- Use Bell colour accents (navy borders, gold title stamps) for brand consistency
+- Use Bell navy for headings and gold accents for reward stars
+- Include a printable “Sticker Sheet” with matching icons
+- Add a parental guide page with tips for consistency
 
 **How to build it in Canva:**
-1. Open Canva → search "coloring page template" → pick a portrait 8.5×11 canvas
-2. Create 10 bold line‑art drawings of safari creatures (lion, giraffe, elephant, zebra, etc.)
-3. Include a simple fact bubble or name label under each animal for a learning touch
-4. Add a decorative front cover with a jungle border and a blank line for the child's name
+1. Open Canva → search "children routine poster" template → choose a bright, 8x11 layout
+2. Replace placeholder icons with toothbrush, breakfast, dressing, and bedtime symbols
+3. Add editable check boxes and a simple heading with the child’s name space
+4. Apply a pastel color palette and a kid‑friendly font like Comic Sans MS
 5. Export as PDF Print → upload to Etsy as a digital download
 
-**Launch price:** $4.29
-**Etsy title:** Safari Animals Coloring Pages PDF for Ages 2-5 – Printable Jungle Coloring Book
-**Tags:** safari, coloringpages, kidsart, preschool, printable, jungle, homeschool
+**Launch price:** $4.99
+**Etsy title:** Morning Routine Chart for Kids Ages 2-6 – Printable Daily Schedule Poster
+**Tags:** morning chart, kids routine, toddler chart, printable poster, daily schedule, behavior tool, Etsy digital
 
 [📋 View this week's full brief →](https://htmlpreview.github.io/?https://github.com/nurnabilahazman/the-bell-newsletter/blob/main/docs/current_brief.html)
 
@@ -149,11 +147,11 @@ Full Bell Transcript roadmap, tech stack, competitor analysis, and how to get fi
 
 ## ⚡ SECTION 4 — Quick Wins This Week
 
-**1. Polish Your Preview Images** — Create a mock‑up showing each coloring page with a colored example and a blank version side‑by‑side; upload both to the listing so shoppers can see the finished look instantly.
+**1. Polish the Visuals** — Add a preview image that shows the product filled in with realistic sample data or completed worksheets; this instantly tells shoppers the end result.
 
-**2. Price for Value Bundles** — Set the price at $9.99 for the 12‑page pack plus bonuses—this positions it as a premium yet affordable bundle and matches the $3‑$15 sweet spot for printable products.
+**2. Price with Value** — Bundle the printable with a matching sticker sheet and charge $7‑$9; highlight the bundle price in the title to attract bargain‑seekers.
 
-**3. Leverage Etsy’s “Free Shipping” Badge** — Offer free instant download (no physical shipping) and enable the $0‑shipping option in your shop settings; the badge boosts visibility in Etsy search and encourages impulse clicks.
+**3. Get Early Reviews** — Offer a limited‑time “first‑10‑buyers” discount in exchange for an honest review; post the review screenshot in the product description to build trust.
 
 ---
 
